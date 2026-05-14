@@ -1,0 +1,38 @@
+# SIMULATION SETTINGS
+num_episodes: 100
+max_workers: 4
+
+# REVENUE
+# Source: Table 4 (PMktRobotDeli) - USC campus robot delivery app
+delivery_revenue: 3.49
+
+# EVENT PROBABILITIES
+# Source: Table 5 CANVAS results
+collision_probability: 0.20    # probability of physical collision requiring assistance
+spill_probability: 0.10        # probability of food spoilage
+timeout_probability: 0.00      # probability of timeout (CANVAS = 0%)
+
+# PEDESTRIAN INJURY COSTS (per incident)
+# Source: Table 4 - NHTSA report via AIS injury scale
+ais0_cost: 380           # no injury
+ais1_cost: 8487          # minor injury
+ais2_cost: 60464         # moderate injury
+ais3_cost: 261200        # serious injury
+
+# AIS probability given collision (simplified)
+ais0_probability: 0.97
+ais1_probability: 0.02
+ais2_probability: 0.008
+ais3_probability: 0.002
+
+# OTHER OPERATIONAL COSTS
+# Source: Table 4
+food_refund_cost: 31.93       # refund cost when food is spoiled (PMktFood)
+delivery_refund_cost: 3.49    # refund cost on timeout (PMktRobotDeli)
+electricity_rate: 0.2704      # USD per kWh - US average (EIA)
+robot_cost: 8000              # Segway E1 hardware price
+
+# CAPEX
+# Source: Table 6 CANVAS
+hardware_cost: 10000          # robot + GPS upfront cost
+data_collection_cost: 2165.79 # training data collection cost
